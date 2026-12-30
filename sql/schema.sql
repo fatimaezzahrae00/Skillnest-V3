@@ -36,18 +36,18 @@ CREATE table users (
     role VARCHAR(20) not null DEFAULT 'apprenant' CHECK (role IN ('apprenant', 'admin')),
     created_at datetime DEFAULT CURRENT_timestamp
     );
- CREATE table lessons (
-    lessonID int PRIMARY KEY AUTO_INCREMENT,
-    coursID int not null,
-    titre VARCHAR(200) NOT NULL,
-    position int not null,
-    duration int not null CHECK (duration > 0),
-     UNIQUE (coursID, position),
-      FOREIGN KEY (coursID)
-        REFERENCES courses(id)
-        ON DELETE CASCADE
-        ON UPDATE CASCADE
- );
+--  CREATE table lessons (
+--     lessonID int PRIMARY KEY AUTO_INCREMENT,
+--     coursID int not null,
+--     titre VARCHAR(200) NOT NULL,
+--     position int not null,
+--     duration int not null CHECK (duration > 0),
+--      UNIQUE (coursID, position),
+--       FOREIGN KEY (coursID)
+--         REFERENCES courses(id)
+--         ON DELETE CASCADE
+--         ON UPDATE CASCADE
+--  );
   
 CREATE TABLE enrollments (
     enrollmentID INT PRIMARY KEY AUTO_INCREMENT,
